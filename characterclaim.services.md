@@ -131,3 +131,45 @@ This function returns True if finds claim_code, or False if didnt find.
   
 ***
  
+
+# get_character_profile_data()
+**get_character_profile_data(**web_content**)**
+
+This function is used to get all the data from the spectrum character profile.
+
+The data is:_cmoniker, spectrum_id, spectrum_enlisted, spectrum_location, avatar_url_
+
+Uses: [get_data_from_string()](#get_data_from_string()) [convert_spectrum_id_to_int()](#convert_spectrum_id_to_int()) [convert_spectrum_date_to_date()](#convert_spectrum_date_to_date()) 
+
+Returns dictionary.
+
+`    spectrum_data = {`
+        `'cmoniker': cmoniker,`
+        `'spectrum_id': spectrum_id,`
+        `'spectrum_enlisted': spectrum_enlisted,`
+        `'spectrum_location': spectrum_location,`
+        `'avatar_url': avatar_url`
+    `}`
+
+
+***
+
+
+
+# get_character_profile_organizations_data()
+**get_character_profile_organizations_data(**web_content**)**
+
+This function is used to get all the data of main organization from the spectrum character profile.
+
+The data is:_spectrum_id, name, rank_name, rank_level_
+
+Uses: [get_data_from_string()](#get_data_from_string()) 
+
+Returns dictionary.
+
+`    spectrum_data = {`
+        `'spectrum_id': spectrum_id,`
+        `'name' : name,`
+        `'rank_name': rank_name,`
+        `'rank_level': rank_level`
+    `}`
