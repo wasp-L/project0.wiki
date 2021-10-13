@@ -35,7 +35,7 @@ Use the function urllib.request.urlopen(url) to get the web_content of url, deco
 ***
 
 
-# get_data_from_string()
+# get_data_from_string
 **get_data_from_string(**web_content, clave_string, initial_position, final_position, final_string**)**
 
 This function is used to extract specify substring from spectrum website (or other one).
