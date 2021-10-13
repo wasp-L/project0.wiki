@@ -59,7 +59,7 @@ For example:
 ***
 
 
-# convert_spectrum_id_to_int()
+# convert_spectrum_id_to_int
 **convert_spectrum_id_to_int(**uee_id_str**)**
 
 This function is used to normalize the extracted spectrum data in uee id area to save in database.
@@ -74,7 +74,7 @@ _uee_id_str_ can be it can be "_#1234567_" or "_n/a_"
 
 ***
 
-# convert_spectrum_date_to_date()
+# convert_spectrum_date_to_date
 **convert_spectrum_date_to_date(**spectrum_date_str**)**
 
 This function is used to normalize the extracted spectrum data in enlisted area to datetime object to save it in data base.
@@ -85,7 +85,7 @@ It returns **datetime**.
 
 ***
  
-# check_character()
+# check_character
 **check_character(**web_content, handle**)**
 
 This function is used to check if the character exists. 
@@ -99,7 +99,7 @@ Check if handle is inside web_content.
 ***
 
  
-# get_claim_data()
+# get_claim_data
 **get_claim_data(user)** 
  
 This function is used to get and return the claim_code record of user in database.
@@ -111,7 +111,7 @@ Return claimcode object.
 
 ***
  
-# delete_claim_code()
+# delete_claim_code
 **delete_claim_code(**user,claim_code**)**
  
 This function is used to delete a claim_code record in database when one character is claimed by this user.
@@ -119,7 +119,7 @@ This function is used to delete a claim_code record in database when one charact
 
 ***
  
-# check_claim_code()
+# check_claim_code
 **check_claim_code(**web_content, claim_code**)**
 
 This function is part of the system to check if the user is real owner of the character.
@@ -132,7 +132,7 @@ This function returns True if finds claim_code, or False if didnt find.
 ***
  
 
-# get_character_profile_data()
+# get_character_profile_data
 **get_character_profile_data(**web_content**)**
 
 This function is used to get all the data from the spectrum character profile.
@@ -156,14 +156,14 @@ Returns dictionary.
 
 
 
-# get_character_profile_organizations_data()
+# get_character_profile_organizations_data
 **get_character_profile_organizations_data(**web_content**)**
 
 This function is used to get all the data of main organization from the spectrum character profile.
 
 The data is:_spectrum_id, name, rank_name, rank_level_
 
-Uses: [get_data_from_string()](#get_data_from_string()) 
+Uses: [get_data_from_string()](#get_data_from_string) 
 
 Returns dictionary.
 
