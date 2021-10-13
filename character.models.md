@@ -2,7 +2,7 @@
 
 
 
-# character
+# Character
 **Model Character**
 
 ...
