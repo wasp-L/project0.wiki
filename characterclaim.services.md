@@ -86,7 +86,6 @@ It returns **datetime**.
 
 ***
  
-# anchor_link 
 **check_character(**web_content, handle**)**
 
 This function is used to check if the character exists. 
