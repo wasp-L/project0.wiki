@@ -124,7 +124,7 @@ This function is used to delete a claim_code record in database when one charact
 
 This function is part of the system to check if the user is real owner of the character.
 
-This function check if claim_code is inside the web_content using get_data_from_string() function.
+This function check if claim_code is inside the web_content using [get_data_from_string()](#get_data_from_string) function.
 
 This function returns True if finds claim_code, or False if didnt find.
   
@@ -139,7 +139,7 @@ This function is used to get all the data from the spectrum character profile.
 
 The data is:_cmoniker, spectrum_id, spectrum_enlisted, spectrum_location, avatar_url_
 
-Uses: [get_data_from_string()](#get_data_from_string()) [convert_spectrum_id_to_int()](#convert_spectrum_id_to_int()) [convert_spectrum_date_to_date()](#convert_spectrum_date_to_date()) 
+Uses: [get_data_from_string()](#get_data_from_string) [convert_spectrum_id_to_int()](#convert_spectrum_id_to_int) [convert_spectrum_date_to_date()](#convert_spectrum_date_to_date) 
 
 Returns dictionary.
 
