@@ -22,5 +22,5 @@ Dir.
 
    * signup.html
 
-*base.html
+* base.html
 
