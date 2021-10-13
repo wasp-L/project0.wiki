@@ -8,6 +8,8 @@ Models of organizations app.
 # Organization
 **Organization()**
 
+Table: organizations_organization
+
 `    server = models.ForeignKey(Server, on_delete=models.SET_NULL, null=True)`
 
     `spectrum_id = models.CharField(max_length=10, blank=False, default="")`
@@ -38,6 +40,8 @@ Models of organizations app.
 
 # Ranks
 **Ranks()**
+
+Table: organizations_ranks
 
 `    organization = models.ForeignKey(Organization, on_delete=models.CASCADE)`
 
