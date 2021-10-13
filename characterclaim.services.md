@@ -234,13 +234,13 @@ This function is used to get the main organization data in character spectrum pr
 
 - Get the organizations data from spectrum > [get_character_profile_organizations_data()](#get_character_profile_organizations_data)
 
-- Update / Create organization with update_or_create method
+- Update / Create [organizations_organization](https://github.com/wasp-L/project0/wiki/organizations.models#organization) with update_or_create method
 
-- Check if character has organization in organization_main and organization_active, it can be None, if its None then update it.
+- Check if character has [organizations_organization](https://github.com/wasp-L/project0/wiki/organizations.models#organization) in organization_main and organization_active, it can be None, if its None then update it.
 
 - Update / Create characters_relorganization 
 
-- Update / Create organizations_rank with the actual rank name of this char
+- Update / Create [organizations_ranks](https://github.com/wasp-L/project0/wiki/organizations.models#ranks) with the actual rank name of this char
 
-Return organization (created/updated) object
+Return [organizations_organization](https://github.com/wasp-L/project0/wiki/organizations.models#organization) (created/updated) object
 
