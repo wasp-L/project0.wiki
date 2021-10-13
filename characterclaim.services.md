@@ -119,6 +119,14 @@ This function is used to delete a claim_code record in database when one charact
 ***
  
  
-**check_claim_code(**user, claim_code**)**
- 
+**check_claim_code(**web_content, claim_code**)**
+
+This function is part of the system to check if the user is real owner of the character.
+
+This function check if claim_code is inside the web_content using get_data_from_string() function.
+
+This function returns True if finds claim_code, or False if didnt find.
+  
+  
+***
  
