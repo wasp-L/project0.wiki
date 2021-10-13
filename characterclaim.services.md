@@ -173,3 +173,36 @@ Returns dictionary.
         `'rank_name': rank_name,`
         `'rank_level': rank_level`
     `}`
+
+
+
+***
+
+
+# get_organizations
+**get_organizations(**web_content**)**
+
+This function is not used yet, and half implemented.
+
+This function get all the organizations inside _web_content_ , it should be the web content from organizations tab of character profile in spectrum.
+
+This function use: [get_data_from_string()](#get_data_from_string) 
+
+
+***
+
+# generate_claim_code
+**generate_claim_code(**user, handle**)**
+
+Generate claim code:
+Generate random 4 digits number and prepare string
+Check if user has registry in claimcode table
+Update registry with new data or create new one
+Return string to set in spectrum
+
+Return example: [ XPanel : 0123 ]
+
+
+***
+
+( Not finished )
