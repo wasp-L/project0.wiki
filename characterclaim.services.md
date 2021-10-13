@@ -37,22 +37,88 @@ Use the function urllib.request.urlopen(url) to get the web_content of url, deco
 
 **get_data_from_string(**web_content, clave_string, initial_position, final_position, final_string**)**
 
-This function, get the position of string clave_string inside web_content.
+This function is used to extract specify substring from spectrum website (or other one).
 
-Then take a substring from this position plus initial_position until this position plus final_position or it meets final_string.
+This function, get the position of string _clave_string_ inside _web_content_.
+
+Then take a substring from this position plus _initial_position_ until this position plus _final_position_ or it meets _final_string_.
 
 For example:
 
-web_content = "abcdefghijk"
-clave_string = "de"
-initial_position = 1
-final_position = 5
-final_string = "h"
+`web_content = "abcdefghijk"`
+`clave_string = "de"`
+`initial_position = 1`
+`final_position = 5`
+`final_string = "h"`
 
-"efg" = get_data_from_string(web_content,clave_string,initial_position, final_position, final_string)
+"**efg**" = get_data_from_string(web_content,clave_string,initial_position, final_position, final_string)
 
 
 
 ***
 
 
+
+**convert_spectrum_id_to_int(**uee_id_str**)**
+
+This function is used to normalize the extracted spectrum data in uee id area to save in database.
+
+_uee_id_str_ can be it can be "_#1234567_" or "_n/a_"
+
+- If it "n/a" return **None**
+
+- If its "#1234567" pop the # and return **integer value**.
+
+
+
+***
+
+
+**convert_spectrum_date_to_date(**spectrum_date_str**)**
+
+This function is used to normalize the extracted spectrum data in enlisted area to datetime object to save it in data base.
+
+It returns **datetime**.
+ 
+ 
+
+***
+ 
+ 
+**check_character(**web_content, handle**)**
+
+This function is used to check if the character exists. 
+
+It needs web_content from the character url and the handle of the character.
+
+Check if handle is inside web_content.
+ 
+ 
+
+***
+
+ 
+ 
+**get_claim_data(user)** 
+ 
+This function is used to get and return the claim_code record of user in database.
+
+Return claimcode object.
+ 
+ 
+ 
+
+***
+ 
+ 
+**delete_claim_code(**user,claim_code**)**
+ 
+This function is used to delete a claim_code record in database when one character is claimed by this user.
+ 
+
+***
+ 
+ 
+**check_claim_code(**user, claim_code**)**
+ 
+ 
