@@ -224,3 +224,23 @@ Character object or string with error text
 2º Boolean: True if created, False if updated.
 
 
+***
+
+
+# get_data_and_crup_organizations
+**get_data_and_crup_organizations(**web_content, character**)**
+
+This function is used to get the main organization data in character spectrum profile and create / update the organizations table, the organizations rank table, the organizations_characters table, the character table and delete the record on claim_codes table.
+
+- Get the organizations data from spectrum > [get_character_profile_organizations_data()](#get_character_profile_organizations_data)
+
+- Update / Create organization with update_or_create method
+
+- Check if character has organization in organization_main and organization_active, it can be None, if its None then update it.
+
+- Update / Create characters_relorganization 
+
+- Update / Create organizations_rank with the actual rank name of this char
+
+Return organization (created/updated) object
+
