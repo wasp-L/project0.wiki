@@ -1,0 +1,45 @@
+### Organizations App - Models
+
+Models of organizations app.
+
+
+***
+
+# Organization
+**Organization()**
+
+`    server = models.ForeignKey(Server, on_delete=models.SET_NULL, null=True)`
+
+    `spectrum_id = models.CharField(max_length=10, blank=False, default="")`
+
+    `created = models.DateTimeField(null=False, auto_now_add=True)`
+    `modified =models.DateTimeField(null=False, auto_now=True)`
+
+    `name = models.CharField(max_length=50, blank=True)`
+    `title = models.PositiveSmallIntegerField(default=0)`
+    `avatar_url = models.CharField(max_length=120, blank=True)`
+
+    `status = models.PositiveSmallIntegerField(default=0)`
+    `public_status = models.PositiveSmallIntegerField(default=0)`
+
+    `affiliates_allowed = models.BooleanField(default=True)`
+
+    `discord_server = models.CharField(max_length=8, blank=True)`
+
+    `karma = models.SmallIntegerField(default=0)`
+    `negative_karma = models.PositiveSmallIntegerField(default=0)`
+    `public_karma = models.PositiveSmallIntegerField(default=0)`
+
+
+
+
+***
+
+
+# Ranks
+**Ranks()**
+
+`    organization = models.ForeignKey(Organization, on_delete=models.CASCADE)`
+
+    `name = models.CharField(max_length=25, blank=True)`
+    `rank = models.PositiveSmallIntegerField(default=0)`
