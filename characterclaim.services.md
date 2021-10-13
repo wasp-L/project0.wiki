@@ -2,7 +2,6 @@
 
 Services for characterclaim app views.
 
-[link](#anchor_link)
 
 
 ***
@@ -27,7 +26,7 @@ Path to acces members web in organizations profile ( url_spectrum_organizations 
 
 ***
 
-
+# get_web_content
 **get_web_content(**url**)**
 
 Use the function urllib.request.urlopen(url) to get the web_content of url, decode it to UTF-8 and return the str()
