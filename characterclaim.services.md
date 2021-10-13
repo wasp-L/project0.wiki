@@ -238,7 +238,7 @@ This function is used to get the main organization data in character spectrum pr
 
 - Check if character has [organizations_organization](https://github.com/wasp-L/project0/wiki/organizations.models#organization) in organization_main and organization_active, it can be None, if its None then update it.
 
-- Update / Create characters_relorganization 
+- Update / Create [character_relorganization](https://github.com/wasp-L/project0/wiki/character.models#RelOrganization) 
 
 - Update / Create [organizations_ranks](https://github.com/wasp-L/project0/wiki/organizations.models#ranks) with the actual rank name of this char
 
