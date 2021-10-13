@@ -205,4 +205,19 @@ Return example: [ XPanel : 0123 ]
 
 ***
 
-( Not finished )
+# get_data_and_crup_character
+**get_data_and_crup_character(**user,web_content,handle**)**
+
+This function get data from spectrum character profile (web_content) and update or create in database with verify method.
+
+- Get data using [get_character_profile_data()](#get_character_profile_data)
+
+- Use the custom update_or_create method of Character manager update_or_create_verified .
+
+Returns: 
+{Boolean, Character or error_str, Boolean}
+
+1º Boolean: True if success, False if failed (inclusive fail the verify method)
+Character object or string with error text
+2º Boolean: True if created, False if updated.
+
