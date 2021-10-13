@@ -2,6 +2,8 @@
 
 Services for characterclaim app views.
 
+[link](#anchor_link)
+
 
 ***
 
@@ -84,7 +86,7 @@ It returns **datetime**.
 
 ***
  
- 
+# anchor_link 
 **check_character(**web_content, handle**)**
 
 This function is used to check if the character exists. 
@@ -118,7 +120,7 @@ This function is used to delete a claim_code record in database when one charact
 
 ***
  
- 
+#anchor_link
 **check_claim_code(**web_content, claim_code**)**
 
 This function is part of the system to check if the user is real owner of the character.
