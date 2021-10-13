@@ -212,12 +212,15 @@ This function get data from spectrum character profile (web_content) and update 
 
 - Get data using [get_character_profile_data()](#get_character_profile_data)
 
-- Use the custom update_or_create method of Character manager update_or_create_verified .
+- Use the custom update_or_create method of [Character](https://github.com/wasp-L/project0/wiki/character.models#character) manager [update_or_create_verified()](https://github.com/wasp-L/project0/wiki/characters.managers#update_or_create_verified) .
 
 Returns: 
-{Boolean, Character or error_str, Boolean}
+`{Boolean, Character or error_str, Boolean}`
 
 1º Boolean: True if success, False if failed (inclusive fail the verify method)
+
 Character object or string with error text
+
 2º Boolean: True if created, False if updated.
+
 
