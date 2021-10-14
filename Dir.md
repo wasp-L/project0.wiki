@@ -36,5 +36,14 @@ Dir
 
    - [Models](https://github.com/wasp-L/project0/wiki/reputations.models)
 
+- App: Activities
+
+   - Models
+
+- App: Global
+
+   - [Models](https://github.com/wasp-L/project0/wiki/global.models)
+
+
 - Dir: [Templates](https://github.com/wasp-L/project0/wiki/Templates) /
 
