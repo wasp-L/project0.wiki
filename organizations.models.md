@@ -10,6 +10,10 @@ Models of organizations app.
 
 Table: organizations_organization
 
+Important info on delete: This table is refered from [Organizations_Ranks](https://github.com/wasp-L/project0/wiki/organizations.models#ranks) and it has on_delete=models.CASCADE **BUT** this table is refered from [Character_rel_organization](https://github.com/wasp-L/project0/wiki/characters.models#rel_organization) and it has on_delete=models.PROTECT, so if you wanna delete one record here, delete first the characters_rel_organization.
+
+
+
 `    server = models.ForeignKey(Server, on_delete=models.SET_NULL, null=True)`
 
     `spectrum_id = models.CharField(max_length=10, blank=False, default="")`
