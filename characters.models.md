@@ -51,20 +51,24 @@ Many-to-many: [Organizations_organization](https://github.com/wasp-L/project0/wi
 ***
 
 
-# RelOrganization
-**RelOrganization()**
+# Rel_Organization
+**Rel_Organization()**
 
-Table: characters_relorganization
+Table: characters_rel_organization
 
-This table should chante (10/14/2021)..
+This table is the many-to-many relation table between [Characters_character](https://github.com/wasp-L/project0/wiki/characters.models#character) and [Organizations_organization](https://github.com/wasp-L/project0/wiki/organizations.models#organization) and add some information to the relation between character and organization.
 
-This table add some information to the relation between character and organization.
+Related tables : [Organizations_Ranks](https://github.com/wasp-L/project0/wiki/organizations.models#ranks)
 
-rank : Its an 0 to 5 integer.
+membership ( Boolean ) : True if its Member, False if its affiliate.
 
-cevent_reputation_allowed : Its boolean, if true, the character can create events with this organization reputation awards.
+cevent_reputation_allowed (Boolean) : If character is allowed to give reputation of this organization as a reward for custom events to other character.
 
-membership : Its boolean, if true, character is member, if false, character is affiliate.
+main ( Boolean) : True to set as a showed organization in XPanel profile
+
+active (Boolean) : True to give reputation from his activities to this organization
+
+
 
 `    character = models.ForeignKey(Character, on_delete=models.CASCADE)`
     `organization = models.ForeignKey(Organization, on_delete=models.CASCADE)`
