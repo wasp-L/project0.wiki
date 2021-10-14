@@ -36,5 +36,5 @@ Dir
 
    - [Models](https://github.com/wasp-L/project0/wiki/reputations.models)
 
-
+- [Templates](https://github.com/wasp-L/project0/wiki/Templates)
 
