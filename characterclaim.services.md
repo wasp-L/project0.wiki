@@ -232,15 +232,22 @@ Character object or string with error text
 
 This function is used to get the main organization data in character spectrum profile and create / update the organizations table, the organizations rank table, the organizations_characters table, the character table and delete the record on claim_codes table.
 
+    In the future when implemented the whole affiliateds organizations feature
+    this function should modify to loop crup all organizations.
+
+    Meanwhile only works for main organization it set the membership, main and active
+    boolean fields default as true always.
+
+
+
 - Get the organizations data from spectrum > [get_character_profile_organizations_data()](#get_character_profile_organizations_data)
 
 - Update / Create [organizations_organization](https://github.com/wasp-L/project0/wiki/organizations.models#organization) with update_or_create method
 
-- Check if character has [organizations_organization](https://github.com/wasp-L/project0/wiki/organizations.models#organization) in organization_main and organization_active, it can be None, if its None then update it.
+- Update / Create [organizations_ranks](https://github.com/wasp-L/project0/wiki/organizations.models#ranks) with the actual rank name of this char
 
 - Update / Create [character_relorganization](https://github.com/wasp-L/project0/wiki/character.models#RelOrganization) 
-
-- Update / Create [organizations_ranks](https://github.com/wasp-L/project0/wiki/organizations.models#ranks) with the actual rank name of this char
+  **Note**  This is point is using temporal vars to set membership, main and active as true meanwhile this function only works for main organization.
 
 Return [organizations_organization](https://github.com/wasp-L/project0/wiki/organizations.models#organization) (created/updated) object
 
