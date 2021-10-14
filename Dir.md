@@ -22,13 +22,19 @@ Dir
 
    - [Forms](https://github.com/wasp-L/project0/wiki/characterclaim.forms)
 
-
-
 - Characters
+
+   - [Models](https://github.com/wasp-L/project0/wiki/characters.models)
+
+   - [Managers](https://github.com/wasp-L/project0/wiki/characters.managers)
 
 - Organizations
 
+   - [Models](https://github.com/wasp-L/project0/wiki/organizations.models)
+
 - Reputations
+
+   - [Models](https://github.com/wasp-L/project0/wiki/reputations.models)
 
 
 
