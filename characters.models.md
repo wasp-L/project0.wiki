@@ -70,8 +70,18 @@ active (Boolean) : True to give reputation from his activities to this organizat
 
 
 
-`    character = models.ForeignKey(Character, on_delete=models.CASCADE)`
-    `organization = models.ForeignKey(Organization, on_delete=models.CASCADE)`
-    `cevent_reputation_allowed = models.BooleanField(default=True)`
-    `rank = models.PositiveSmallIntegerField(default=0)`
-    `membership = models.BooleanField(default=True)`
+`        """ Relations between character and organizations. """
+
+    character = models.ForeignKey(Character, on_delete=models.CASCADE)
+    organization = models.ForeignKey(Organization, on_delete=models.CASCADE)
+    
+    rank = models.ForeignKey(Ranks, on_delete=models.PROTECT)
+
+    # Membership: True = Member / False = Affiliate
+    membership = models.BooleanField(default=True)
+    # Organization showed in char profile
+    main = models.BooleanField(default=False)
+    # Organization active for reputation rewards
+    active = models.BooleanField(default=False)
+    # Allowed to give reputation to others on custom events rewards
+    cevent_reputation_allowed = models.BooleanField(default=True)`
