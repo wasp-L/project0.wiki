@@ -40,9 +40,9 @@ Dir
 
    - [Models](https://github.com/wasp-L/project0/wiki/activities.models)
 
-- App: Global
+- App: JIRE
 
-   - [Models](https://github.com/wasp-L/project0/wiki/global.models)
+   - [Models](https://github.com/wasp-L/project0/wiki/jire.models)
 
 
 - Dir: [Templates](https://github.com/wasp-L/project0/wiki/Templates) /
