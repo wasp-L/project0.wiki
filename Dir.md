@@ -38,7 +38,7 @@ Dir
 
 - App: Activities
 
-   - Models
+   - [Models](https://github.com/wasp-L/project0/wiki/activities.models)
 
 - App: Global
 
