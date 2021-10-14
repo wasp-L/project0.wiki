@@ -2,7 +2,7 @@ Dir
 
 [characterclaim - App](https://github.com/wasp-L/project0/wiki/App-characterclaim)
 
-- Users
+- App: Users
 
    - [Views](https://github.com/wasp-L/project0/wiki/users.views)
 
@@ -12,7 +12,7 @@ Dir
 
    - [Admin](https://github.com/wasp-L/project0/wiki/users.admin)
 
-- [Character Claim](https://github.com/wasp-L/project0/wiki/App-characterclaim)
+- App: [Character Claim](https://github.com/wasp-L/project0/wiki/App-characterclaim)
 
    - [Views](https://github.com/wasp-L/project0/wiki/characterclaim.views)
 
@@ -22,19 +22,19 @@ Dir
 
    - [Forms](https://github.com/wasp-L/project0/wiki/characterclaim.forms)
 
-- Characters
+- App: Characters
 
    - [Models](https://github.com/wasp-L/project0/wiki/characters.models)
 
    - [Managers](https://github.com/wasp-L/project0/wiki/characters.managers)
 
-- Organizations
+- App: Organizations
 
    - [Models](https://github.com/wasp-L/project0/wiki/organizations.models)
 
-- Reputations
+- App: Reputations
 
    - [Models](https://github.com/wasp-L/project0/wiki/reputations.models)
 
-- [Templates](https://github.com/wasp-L/project0/wiki/Templates)
+- Dir: [Templates](https://github.com/wasp-L/project0/wiki/Templates) /
 
